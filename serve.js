@@ -32,7 +32,7 @@ const server = http.createServer((request, response) => {
       : pathname.startsWith("/logos_64x64/") &&
           /^[a-z0-9-]+\.png$/i.test(pathname.slice("/logos_64x64/".length))
         ? pathname.slice(1)
-        : ["bank_codes.html", "bank_logos_atlas.svg"].includes(pathname.slice(1))
+        : ["bank_codes.html", "bank_logos_atlas.svg", "favicon.svg"].includes(pathname.slice(1))
           ? pathname.slice(1)
           : null;
 
