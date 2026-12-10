@@ -1,0 +1,2154 @@
+﻿[
+    {
+        "name":  "5TT MFB",
+        "code":  "51455",
+        "slug":  "5tt-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/5tt-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/5tt-mfb.png"
+    },
+    {
+        "name":  "78 Finance Company Ltd",
+        "code":  "40195",
+        "slug":  "78-finance-company-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/78-finance-company-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/78-finance-company-ltd.png"
+    },
+    {
+        "name":  "9jaPay Microfinance Bank",
+        "code":  "090629",
+        "slug":  "9japay-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/9japay-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/9japay-microfinance-bank.png"
+    },
+    {
+        "name":  "9mobile 9Payment Service Bank",
+        "code":  "120001",
+        "slug":  "9mobile-9payment-service-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/9mobile-9payment-service-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/9mobile-9payment-service-bank.png"
+    },
+    {
+        "name":  "Abbey Mortgage Bank",
+        "code":  "404",
+        "slug":  "abbey-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/abbey-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/abbey-mortgage-bank.png"
+    },
+    {
+        "name":  "Above Only MFB",
+        "code":  "51204",
+        "slug":  "above-only-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/above-only-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/above-only-mfb.png"
+    },
+    {
+        "name":  "Abulesoro MFB",
+        "code":  "51312",
+        "slug":  "abulesoro-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/abulesoro-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/abulesoro-mfb.png"
+    },
+    {
+        "name":  "Access Bank",
+        "code":  "044",
+        "slug":  "access-bank",
+        "ussd":  "*901#",
+        "logo_file":  "logos_64x64/access-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/access-bank.png"
+    },
+    {
+        "name":  "Access Bank (Diamond)",
+        "code":  "063",
+        "slug":  "access-bank-diamond",
+        "ussd":  "*426#",
+        "logo_file":  "logos_64x64/access-bank-diamond.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/access-bank-diamond.png"
+    },
+    {
+        "name":  "Accion Microfinance Bank",
+        "code":  "602",
+        "slug":  "accion-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/accion-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/accion-microfinance-bank.png"
+    },
+    {
+        "name":  "Adamawa Mortgage Bank Limited",
+        "code":  "90102",
+        "slug":  "adamawa-mortgage-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/adamawa-mortgage-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/adamawa-mortgage-bank-limited.png"
+    },
+    {
+        "name":  "Advancly MFB",
+        "code":  "090759",
+        "slug":  "advancly-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/advancly-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/advancly-mfb.png"
+    },
+    {
+        "name":  "Aella MFB",
+        "code":  "50315",
+        "slug":  "aella-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/aella-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/aella-mfb.png"
+    },
+    {
+        "name":  "AG Mortgage Bank",
+        "code":  "90077",
+        "slug":  "ag-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ag-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ag-mortgage-bank.png"
+    },
+    {
+        "name":  "Ahmadu Bello University Microfinance Bank",
+        "code":  "50036",
+        "slug":  "ahmadu-bello-university-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ahmadu-bello-university-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ahmadu-bello-university-microfinance-bank.png"
+    },
+    {
+        "name":  "Airtel Smartcash PSB",
+        "code":  "120004",
+        "slug":  "airtel-smartcash-psb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/airtel-smartcash-psb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/airtel-smartcash-psb.png"
+    },
+    {
+        "name":  "AKU Microfinance Bank",
+        "code":  "51336",
+        "slug":  "aku-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/aku-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/aku-microfinance-bank.png"
+    },
+    {
+        "name":  "Akuchukwu Microfinance Bank Limited",
+        "code":  "090561",
+        "slug":  "akuchukwu-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/akuchukwu-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/akuchukwu-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Al-Barakah Microfinance Bank",
+        "code":  "50055",
+        "slug":  "al-barakah-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/al-barakah-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/al-barakah-microfinance-bank.png"
+    },
+    {
+        "name":  "ALAT by WEMA",
+        "code":  "035A",
+        "slug":  "alat-by-wema",
+        "ussd":  "*945*100#",
+        "logo_file":  "logos_64x64/alat-by-wema.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/alat-by-wema.png"
+    },
+    {
+        "name":  "Alert MFB",
+        "code":  "51074",
+        "slug":  "alert-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/alert-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/alert-mfb.png"
+    },
+    {
+        "name":  "ALLWORKERS MFB",
+        "code":  "50059",
+        "slug":  "allworkers-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/allworkers-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/allworkers-mfb.png"
+    },
+    {
+        "name":  "Alpha Morgan Bank",
+        "code":  "108",
+        "slug":  "alpha-morgan-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/alpha-morgan-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/alpha-morgan-bank.png"
+    },
+    {
+        "name":  "Alternative bank",
+        "code":  "000304",
+        "slug":  "alternative-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/alternative-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/alternative-bank.png"
+    },
+    {
+        "name":  "Amju Unique MFB",
+        "code":  "50926",
+        "slug":  "amju-unique-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/amju-unique-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/amju-unique-mfb.png"
+    },
+    {
+        "name":  "Aramoko MFB",
+        "code":  "50083",
+        "slug":  "aramoko-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/aramoko-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/aramoko-mfb.png"
+    },
+    {
+        "name":  "ASO Savings and Loans",
+        "code":  "401",
+        "slug":  "asosavings",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/asosavings.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/asosavings.png"
+    },
+    {
+        "name":  "ASSET MATRIX MFB",
+        "code":  "90287",
+        "slug":  "asset-matrix-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/asset-matrix-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/asset-matrix-mfb.png"
+    },
+    {
+        "name":  "Assets Microfinance Bank",
+        "code":  "50092",
+        "slug":  "assets-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/assets-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/assets-microfinance-bank.png"
+    },
+    {
+        "name":  "Astrapolaris MFB LTD",
+        "code":  "MFB50094",
+        "slug":  "astrapolaris-mfb-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/astrapolaris-mfb-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/astrapolaris-mfb-ltd.png"
+    },
+    {
+        "name":  "ATBU MFB",
+        "code":  "90451",
+        "slug":  "atbu-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/atbu-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/atbu-mfb.png"
+    },
+    {
+        "name":  "AVUENEGBE MICROFINANCE BANK",
+        "code":  "090478",
+        "slug":  "avuenegbe-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/avuenegbe-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/avuenegbe-microfinance-bank.png"
+    },
+    {
+        "name":  "AWACASH MICROFINANCE BANK",
+        "code":  "51351",
+        "slug":  "awacash-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/awacash-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/awacash-microfinance-bank.png"
+    },
+    {
+        "name":  "AZTEC MICROFINANCE BANK LIMITED",
+        "code":  "51337",
+        "slug":  "aztec-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/aztec-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/aztec-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Bainescredit MFB",
+        "code":  "51229",
+        "slug":  "bainescredit-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bainescredit-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bainescredit-mfb.png"
+    },
+    {
+        "name":  "Banc Corp Microfinance Bank",
+        "code":  "50117",
+        "slug":  "banc-corp-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/banc-corp-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/banc-corp-microfinance-bank.png"
+    },
+    {
+        "name":  "BANK OF AGRICULTURE",
+        "code":  "90367",
+        "slug":  "bank-of-agriculture",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bank-of-agriculture.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bank-of-agriculture.png"
+    },
+    {
+        "name":  "Bank78 Microfinance Bank",
+        "code":  "11072",
+        "slug":  "bank78-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bank78-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bank78-microfinance-bank.png"
+    },
+    {
+        "name":  "BANKIT MFB",
+        "code":  "50572",
+        "slug":  "bankit-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bankit-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bankit-mfb.png"
+    },
+    {
+        "name":  "BANKLY MFB",
+        "code":  "51341",
+        "slug":  "bankly-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bankly-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bankly-mfb.png"
+    },
+    {
+        "name":  "Baobab Microfinance Bank",
+        "code":  "MFB50992",
+        "slug":  "baobab-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/baobab-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/baobab-microfinance-bank.png"
+    },
+    {
+        "name":  "BC Kash Microfinance Bank",
+        "code":  "51212",
+        "slug":  "bc-kash-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bc-kash-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bc-kash-microfinance-bank.png"
+    },
+    {
+        "name":  "BellBank Microfinance Bank",
+        "code":  "51100",
+        "slug":  "bellbank-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bellbank-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bellbank-microfinance-bank.png"
+    },
+    {
+        "name":  "Benysta Microfinance Bank Limited",
+        "code":  "51267",
+        "slug":  "benysta-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/benysta-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/benysta-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Berachah Microfinance Bank Ltd.",
+        "code":  "50122",
+        "slug":  "berachah-microfinance-bank-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/berachah-microfinance-bank-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/berachah-microfinance-bank-ltd.png"
+    },
+    {
+        "name":  "Beststar Microfinance Bank",
+        "code":  "50123",
+        "slug":  "beststar-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/beststar-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/beststar-microfinance-bank.png"
+    },
+    {
+        "name":  "BLOC MFB",
+        "code":  "51411",
+        "slug":  "bloc-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bloc-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bloc-mfb.png"
+    },
+    {
+        "name":  "BOLD MFB",
+        "code":  "50725",
+        "slug":  "bold-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bold-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bold-mfb.png"
+    },
+    {
+        "name":  "Boost Microfinance Bank",
+        "code":  "51449",
+        "slug":  "boost-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/boost-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/boost-microfinance-bank.png"
+    },
+    {
+        "name":  "Bosak Microfinance Bank",
+        "code":  "650",
+        "slug":  "bosak-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bosak-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bosak-microfinance-bank.png"
+    },
+    {
+        "name":  "Bowen Microfinance Bank",
+        "code":  "50931",
+        "slug":  "bowen-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bowen-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bowen-microfinance-bank.png"
+    },
+    {
+        "name":  "Branch International Finance Company Limited",
+        "code":  "FC40163",
+        "slug":  "branch-international-finance-company-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/branch-international-finance-company-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/branch-international-finance-company-limited.png"
+    },
+    {
+        "name":  "Brent Mortgage bank",
+        "code":  "90070",
+        "slug":  "brent-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/brent-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/brent-mortgage-bank.png"
+    },
+    {
+        "name":  "BuyPower MFB",
+        "code":  "50645",
+        "slug":  "buypower-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/buypower-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/buypower-mfb.png"
+    },
+    {
+        "name":  "BWAY MFB",
+        "code":  "90774",
+        "slug":  "bway-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/bway-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/bway-mfb.png"
+    },
+    {
+        "name":  "Carbon",
+        "code":  "565",
+        "slug":  "carbon",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/carbon.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/carbon.png"
+    },
+    {
+        "name":  "Cashbridge Microfinance Bank Limited",
+        "code":  "51353",
+        "slug":  "cashbridge-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/cashbridge-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/cashbridge-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "CASHCONNECT MFB",
+        "code":  "865",
+        "slug":  "cashconnect-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/cashconnect-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/cashconnect-mfb.png"
+    },
+    {
+        "name":  "Cedrus MFB",
+        "code":  "51437",
+        "slug":  "cedrus-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/cedrus-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/cedrus-mfb.png"
+    },
+    {
+        "name":  "CEMCS Microfinance Bank",
+        "code":  "50823",
+        "slug":  "cemcs-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/cemcs-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/cemcs-microfinance-bank.png"
+    },
+    {
+        "name":  "Centrum Finance",
+        "code":  "050032",
+        "slug":  "centrum-finance",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/centrum-finance.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/centrum-finance.png"
+    },
+    {
+        "name":  "CHAMS MOBILE MFB",
+        "code":  "100036",
+        "slug":  "chams-mobile-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/chams-mobile-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/chams-mobile-mfb.png"
+    },
+    {
+        "name":  "Chanelle Microfinance Bank Limited",
+        "code":  "50171",
+        "slug":  "chanelle-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/chanelle-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/chanelle-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Chikum Microfinance bank",
+        "code":  "312",
+        "slug":  "chikum-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/chikum-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/chikum-microfinance-bank.png"
+    },
+    {
+        "name":  "Citibank Nigeria",
+        "code":  "023",
+        "slug":  "citibank-nigeria",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/citibank-nigeria.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/citibank-nigeria.png"
+    },
+    {
+        "name":  "CITYCODE MORTAGE BANK",
+        "code":  "070027",
+        "slug":  "citycode-mortage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/citycode-mortage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/citycode-mortage-bank.png"
+    },
+    {
+        "name":  "Civic Microfinance Bank Limited",
+        "code":  "50186",
+        "slug":  "civic-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/civic-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/civic-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Consumer Microfinance Bank",
+        "code":  "50910",
+        "slug":  "consumer-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/consumer-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/consumer-microfinance-bank.png"
+    },
+    {
+        "name":  "Cool Microfinance Bank Limited",
+        "code":  "51458",
+        "slug":  "cool-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/cool-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/cool-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Cooperative Mortgage Bank",
+        "code":  "90089",
+        "slug":  "cooperative-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/cooperative-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/cooperative-mortgage-bank.png"
+    },
+    {
+        "name":  "Corestep MFB",
+        "code":  "50204",
+        "slug":  "corestep-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/corestep-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/corestep-mfb.png"
+    },
+    {
+        "name":  "Coronation Merchant Bank",
+        "code":  "559",
+        "slug":  "coronation-merchant-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/coronation-merchant-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/coronation-merchant-bank.png"
+    },
+    {
+        "name":  "County Finance Limited",
+        "code":  "FC40128",
+        "slug":  "county-finance-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/county-finance-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/county-finance-limited.png"
+    },
+    {
+        "name":  "Credit Direct Limited",
+        "code":  "40119",
+        "slug":  "credit-direct-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/credit-direct-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/credit-direct-limited.png"
+    },
+    {
+        "name":  "Crescent MFB",
+        "code":  "51297",
+        "slug":  "crescent-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/crescent-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/crescent-mfb.png"
+    },
+    {
+        "name":  "Crust Microfinance Bank",
+        "code":  "090560",
+        "slug":  "crust-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/crust-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/crust-microfinance-bank.png"
+    },
+    {
+        "name":  "CRUTECH MICROFINANCE BANK LTD",
+        "code":  "50216",
+        "slug":  "crutech-microfinance-bank-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/crutech-microfinance-bank-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/crutech-microfinance-bank-ltd.png"
+    },
+    {
+        "name":  "Dash Microfinance Bank",
+        "code":  "51368",
+        "slug":  "dash-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/dash-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/dash-microfinance-bank.png"
+    },
+    {
+        "name":  "Davenport MICROFINANCE BANK",
+        "code":  "51334",
+        "slug":  "davenport-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/davenport-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/davenport-microfinance-bank.png"
+    },
+    {
+        "name":  "Dillon Microfinance Bank",
+        "code":  "51450",
+        "slug":  "dillon-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/dillon-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/dillon-microfinance-bank.png"
+    },
+    {
+        "name":  "Dot Microfinance Bank",
+        "code":  "50162",
+        "slug":  "dot-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/dot-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/dot-microfinance-bank.png"
+    },
+    {
+        "name":  "EBSU Microfinance Bank",
+        "code":  "50922",
+        "slug":  "ebsu-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ebsu-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ebsu-microfinance-bank.png"
+    },
+    {
+        "name":  "Ecobank Nigeria",
+        "code":  "050",
+        "slug":  "ecobank-nigeria",
+        "ussd":  "*326#",
+        "logo_file":  "logos_64x64/ecobank-nigeria.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ecobank-nigeria.png"
+    },
+    {
+        "name":  "Ekimogun MFB",
+        "code":  "50263",
+        "slug":  "ekimogun-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ekimogun-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ekimogun-mfb.png"
+    },
+    {
+        "name":  "Ekondo Microfinance Bank",
+        "code":  "098",
+        "slug":  "ekondo-microfinance-bank",
+        "ussd":  "*540*178#",
+        "logo_file":  "logos_64x64/ekondo-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ekondo-microfinance-bank.png"
+    },
+    {
+        "name":  "ESO-E MICROFINANCE BANK LIMITED",
+        "code":  "50280",
+        "slug":  "eso-e-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/eso-e-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/eso-e-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Ethica MFB",
+        "code":  "51475",
+        "slug":  "ethica-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ethica-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ethica-mfb.png"
+    },
+    {
+        "name":  "EXCEL FINANCE BANK",
+        "code":  "090678",
+        "slug":  "excel-finance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/excel-finance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/excel-finance-bank.png"
+    },
+    {
+        "name":  "Eyowo",
+        "code":  "50126",
+        "slug":  "eyowo",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/eyowo.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/eyowo.png"
+    },
+    {
+        "name":  "Fairmoney Microfinance Bank",
+        "code":  "51318",
+        "slug":  "fairmoney-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/fairmoney-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/fairmoney-microfinance-bank.png"
+    },
+    {
+        "name":  "FCMB MFB",
+        "code":  "51241",
+        "slug":  "fcmb-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/fcmb-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/fcmb-mfb.png"
+    },
+    {
+        "name":  "Fedeth MFB",
+        "code":  "50298",
+        "slug":  "fedeth-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/fedeth-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/fedeth-mfb.png"
+    },
+    {
+        "name":  "Fewchore Finance Company Limited",
+        "code":  "050002",
+        "slug":  "fewchore-finance-company-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/fewchore-finance-company-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/fewchore-finance-company-limited.png"
+    },
+    {
+        "name":  "FFS Microfinance Bank",
+        "code":  "51110",
+        "slug":  "ffs-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ffs-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ffs-microfinance-bank.png"
+    },
+    {
+        "name":  "Fidelity Bank",
+        "code":  "070",
+        "slug":  "fidelity-bank",
+        "ussd":  "*770#",
+        "logo_file":  "logos_64x64/fidelity-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/fidelity-bank.png"
+    },
+    {
+        "name":  "Firmus MFB",
+        "code":  "51314",
+        "slug":  "firmus-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/firmus-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/firmus-mfb.png"
+    },
+    {
+        "name":  "First Bank of Nigeria",
+        "code":  "011",
+        "slug":  "first-bank-of-nigeria",
+        "ussd":  "*894#",
+        "logo_file":  "logos_64x64/first-bank-of-nigeria.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/first-bank-of-nigeria.png"
+    },
+    {
+        "name":  "First City Monument Bank",
+        "code":  "214",
+        "slug":  "first-city-monument-bank",
+        "ussd":  "*329#",
+        "logo_file":  "logos_64x64/first-city-monument-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/first-city-monument-bank.png"
+    },
+    {
+        "name":  "First Option MFB",
+        "code":  "50934",
+        "slug":  "first-option-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/first-option-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/first-option-mfb.png"
+    },
+    {
+        "name":  "FIRST ROYAL MICROFINANCE BANK",
+        "code":  "090164",
+        "slug":  "first-royal-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/first-royal-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/first-royal-microfinance-bank.png"
+    },
+    {
+        "name":  "FIRSTMIDAS MFB",
+        "code":  "51333",
+        "slug":  "firstmidas-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/firstmidas-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/firstmidas-mfb.png"
+    },
+    {
+        "name":  "FirstTrust Mortgage Bank Nigeria",
+        "code":  "413",
+        "slug":  "firsttrust-mortgage-bank-nigeria",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/firsttrust-mortgage-bank-nigeria.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/firsttrust-mortgage-bank-nigeria.png"
+    },
+    {
+        "name":  "Flutterwave MFB",
+        "code":  "090567",
+        "slug":  "flutterwave-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/flutterwave-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/flutterwave-mfb.png"
+    },
+    {
+        "name":  "Fortress MFB",
+        "code":  "D53",
+        "slug":  "fortress-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/fortress-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/fortress-mfb.png"
+    },
+    {
+        "name":  "FSDH Merchant Bank Limited",
+        "code":  "501",
+        "slug":  "fsdh-merchant-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/fsdh-merchant-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/fsdh-merchant-bank-limited.png"
+    },
+    {
+        "name":  "Gateway Mortgage Bank LTD",
+        "code":  "812",
+        "slug":  "gateway-mortgage-bank-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/gateway-mortgage-bank-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/gateway-mortgage-bank-ltd.png"
+    },
+    {
+        "name":  "Globus Bank",
+        "code":  "00103",
+        "slug":  "globus-bank",
+        "ussd":  "*989#",
+        "logo_file":  "logos_64x64/globus-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/globus-bank.png"
+    },
+    {
+        "name":  "GLORY MFB",
+        "code":  "90278",
+        "slug":  "glory-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/glory-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/glory-mfb.png"
+    },
+    {
+        "name":  "Goldman MFB",
+        "code":  "090574",
+        "slug":  "goldman-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/goldman-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/goldman-mfb.png"
+    },
+    {
+        "name":  "GOMBE MFB",
+        "code":  "90586",
+        "slug":  "gombe-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/gombe-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/gombe-mfb.png"
+    },
+    {
+        "name":  "GoMoney",
+        "code":  "100022",
+        "slug":  "gomoney",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/gomoney.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/gomoney.png"
+    },
+    {
+        "name":  "GOOD SHEPHERD MICROFINANCE BANK",
+        "code":  "090664",
+        "slug":  "good-shepherd-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/good-shepherd-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/good-shepherd-microfinance-bank.png"
+    },
+    {
+        "name":  "GRANTS MFB",
+        "code":  "90335",
+        "slug":  "grants-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/grants-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/grants-mfb.png"
+    },
+    {
+        "name":  "Greenwich Merchant Bank",
+        "code":  "562",
+        "slug":  "greenwich-merchant-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/greenwich-merchant-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/greenwich-merchant-bank.png"
+    },
+    {
+        "name":  "GROOMING MICROFINANCE BANK",
+        "code":  "51276",
+        "slug":  "grooming-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/grooming-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/grooming-microfinance-bank.png"
+    },
+    {
+        "name":  "GTI MFB",
+        "code":  "50368",
+        "slug":  "gti-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/gti-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/gti-mfb.png"
+    },
+    {
+        "name":  "Guaranty Trust Bank",
+        "code":  "058",
+        "slug":  "guaranty-trust-bank",
+        "ussd":  "*737#",
+        "logo_file":  "logos_64x64/guaranty-trust-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/guaranty-trust-bank.png"
+    },
+    {
+        "name":  "Hackman Microfinance Bank",
+        "code":  "51251",
+        "slug":  "hackman-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/hackman-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/hackman-microfinance-bank.png"
+    },
+    {
+        "name":  "Haggai Mortgage Bank",
+        "code":  "90065",
+        "slug":  "haggai-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/haggai-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/haggai-mortgage-bank.png"
+    },
+    {
+        "name":  "Hasal Microfinance Bank",
+        "code":  "50383",
+        "slug":  "hasal-microfinance-bank",
+        "ussd":  "*322*127#",
+        "logo_file":  "logos_64x64/hasal-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/hasal-microfinance-bank.png"
+    },
+    {
+        "name":  "Hayat Trust MFB",
+        "code":  "51364",
+        "slug":  "hayat-trust-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/hayat-trust-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/hayat-trust-mfb.png"
+    },
+    {
+        "name":  "HopePSB",
+        "code":  "120002",
+        "slug":  "hopepsb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/hopepsb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/hopepsb.png"
+    },
+    {
+        "name":  "IBBU MFB",
+        "code":  "51279",
+        "slug":  "ibbu-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ibbu-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ibbu-mfb.png"
+    },
+    {
+        "name":  "Ibile Microfinance Bank",
+        "code":  "51244",
+        "slug":  "ibile-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ibile-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ibile-microfinance-bank.png"
+    },
+    {
+        "name":  "Ibom Mortgage Bank",
+        "code":  "90012",
+        "slug":  "ibom-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ibom-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ibom-mortgage-bank.png"
+    },
+    {
+        "name":  "Ikoyi Osun MFB",
+        "code":  "50439",
+        "slug":  "ikoyi-osun-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ikoyi-osun-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ikoyi-osun-mfb.png"
+    },
+    {
+        "name":  "Ilaro Poly Microfinance Bank",
+        "code":  "50442",
+        "slug":  "ilaro-poly-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ilaro-poly-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ilaro-poly-microfinance-bank.png"
+    },
+    {
+        "name":  "Imowo MFB",
+        "code":  "50453",
+        "slug":  "imowo-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/imowo-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/imowo-mfb.png"
+    },
+    {
+        "name":  "IMPERIAL HOMES MORTAGE BANK",
+        "code":  "415",
+        "slug":  "imperial-homes-mortage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/imperial-homes-mortage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/imperial-homes-mortage-bank.png"
+    },
+    {
+        "name":  "INEBA GOGO MFB",
+        "code":  "51462",
+        "slug":  "ineba-gogo-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ineba-gogo-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ineba-gogo-mfb.png"
+    },
+    {
+        "name":  "Infinity MFB",
+        "code":  "50457",
+        "slug":  "infinity-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/infinity-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/infinity-mfb.png"
+    },
+    {
+        "name":  "Infinity trust  Mortgage Bank",
+        "code":  "070016",
+        "slug":  "infinity-trust-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/infinity-trust-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/infinity-trust-mortgage-bank.png"
+    },
+    {
+        "name":  "Jaiz Bank",
+        "code":  "301",
+        "slug":  "jaiz-bank",
+        "ussd":  "*389*301#",
+        "logo_file":  "logos_64x64/jaiz-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/jaiz-bank.png"
+    },
+    {
+        "name":  "Jubilee Life Mortgage Bank",
+        "code":  "402",
+        "slug":  "jubilee-life-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/jubilee-life-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/jubilee-life-mortgage-bank.png"
+    },
+    {
+        "name":  "Kadpoly MFB",
+        "code":  "50502",
+        "slug":  "kadpoly-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kadpoly-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kadpoly-mfb.png"
+    },
+    {
+        "name":  "KANOPOLY MFB",
+        "code":  "51308",
+        "slug":  "kanopoly-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kanopoly-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kanopoly-mfb.png"
+    },
+    {
+        "name":  "KAYI MFB",
+        "code":  "90667",
+        "slug":  "kayi-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kayi-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kayi-mfb.png"
+    },
+    {
+        "name":  "Kayvee Microfinance Bank",
+        "code":  "5129",
+        "slug":  "kayvee-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kayvee-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kayvee-microfinance-bank.png"
+    },
+    {
+        "name":  "Kebbi Homes Savings and Loans Limited",
+        "code":  "90028",
+        "slug":  "kebbi-homes-savings-and-loans-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kebbi-homes-savings-and-loans-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kebbi-homes-savings-and-loans-limited.png"
+    },
+    {
+        "name":  "Keystone Bank",
+        "code":  "082",
+        "slug":  "keystone-bank",
+        "ussd":  "*7111#",
+        "logo_file":  "logos_64x64/keystone-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/keystone-bank.png"
+    },
+    {
+        "name":  "Kolomoni MFB",
+        "code":  "899",
+        "slug":  "kolomoni-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kolomoni-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kolomoni-mfb.png"
+    },
+    {
+        "name":  "Kolomoni Microfinance Bank",
+        "code":  "100025",
+        "slug":  "kolomoni-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kolomoni-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kolomoni-microfinance-bank.png"
+    },
+    {
+        "name":  "KONGAPAY (Kongapay Technologies Limited)(formerly Zinternet)",
+        "code":  "100025",
+        "slug":  "kongapay-kongapay-technologies-limited-formerly-zinternet",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kongapay-kongapay-technologies-limited-formerly-zinternet.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kongapay-kongapay-technologies-limited-formerly-zinternet.png"
+    },
+    {
+        "name":  "Kredi Money MFB LTD",
+        "code":  "50200",
+        "slug":  "kredi-money-mfb-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kredi-money-mfb-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kredi-money-mfb-ltd.png"
+    },
+    {
+        "name":  "Kuda Bank",
+        "code":  "50211",
+        "slug":  "kuda-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/kuda-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/kuda-bank.png"
+    },
+    {
+        "name":  "Lagos Building Investment Company Plc.",
+        "code":  "90052",
+        "slug":  "lagos-building-investment-company-plc",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/lagos-building-investment-company-plc.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/lagos-building-investment-company-plc.png"
+    },
+    {
+        "name":  "Lemmy MFB",
+        "code":  "091003",
+        "slug":  "lemmy-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/lemmy-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/lemmy-mfb.png"
+    },
+    {
+        "name":  "Letshego Microfinance Bank",
+        "code":  "090420",
+        "slug":  "letshego-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/letshego-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/letshego-microfinance-bank.png"
+    },
+    {
+        "name":  "Links MFB",
+        "code":  "50549",
+        "slug":  "links-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/links-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/links-mfb.png"
+    },
+    {
+        "name":  "Living Trust Mortgage Bank",
+        "code":  "031",
+        "slug":  "living-trust-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/living-trust-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/living-trust-mortgage-bank.png"
+    },
+    {
+        "name":  "LOMA MFB",
+        "code":  "50491",
+        "slug":  "loma-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/loma-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/loma-mfb.png"
+    },
+    {
+        "name":  "Lotus Bank",
+        "code":  "303",
+        "slug":  "lotus-bank",
+        "ussd":  "*5045#",
+        "logo_file":  "logos_64x64/lotus-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/lotus-bank.png"
+    },
+    {
+        "name":  "Maal MFB",
+        "code":  "51444",
+        "slug":  "maal-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/maal-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/maal-mfb.png"
+    },
+    {
+        "name":  "MAHFUZ MFB",
+        "code":  "90825",
+        "slug":  "mahfuz-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mahfuz-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mahfuz-mfb.png"
+    },
+    {
+        "name":  "MAINSTREET MICROFINANCE BANK",
+        "code":  "090171",
+        "slug":  "mainstreet-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mainstreet-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mainstreet-microfinance-bank.png"
+    },
+    {
+        "name":  "Mayden Microfinance Bank",
+        "code":  "51474",
+        "slug":  "mayden-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mayden-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mayden-microfinance-bank.png"
+    },
+    {
+        "name":  "Mayfair MFB",
+        "code":  "50563",
+        "slug":  "mayfair-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mayfair-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mayfair-mfb.png"
+    },
+    {
+        "name":  "Mayfresh Mortgage Bank",
+        "code":  "90003",
+        "slug":  "mayfresh-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mayfresh-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mayfresh-mortgage-bank.png"
+    },
+    {
+        "name":  "Mega Microfinance Bank",
+        "code":  "50570",
+        "slug":  "mega-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mega-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mega-microfinance-bank.png"
+    },
+    {
+        "name":  "Michael Okpara UniAgric Microfinance Bank",
+        "code":  "MFB51116M",
+        "slug":  "michael-okpara-uniagric-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/michael-okpara-uniagric-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/michael-okpara-uniagric-microfinance-bank.png"
+    },
+    {
+        "name":  "Mint MFB",
+        "code":  "50304",
+        "slug":  "mint-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mint-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mint-mfb.png"
+    },
+    {
+        "name":  "Money Master PSB",
+        "code":  "946",
+        "slug":  "money-master-psb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/money-master-psb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/money-master-psb.png"
+    },
+    {
+        "name":  "Moniepoint MFB",
+        "code":  "50515",
+        "slug":  "moniepoint-mfb-ng",
+        "ussd":  "*5573#",
+        "logo_file":  "logos_64x64/moniepoint-mfb-ng.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/moniepoint-mfb-ng.png"
+    },
+    {
+        "name":  "MTN Momo PSB",
+        "code":  "120003",
+        "slug":  "mtn-momo-psb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mtn-momo-psb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mtn-momo-psb.png"
+    },
+    {
+        "name":  "MUTUAL BENEFITS MICROFINANCE BANK",
+        "code":  "090190",
+        "slug":  "mutual-benefits-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/mutual-benefits-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/mutual-benefits-microfinance-bank.png"
+    },
+    {
+        "name":  "NET MICROFINANCE BANK",
+        "code":  "51361",
+        "slug":  "net-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/net-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/net-microfinance-bank.png"
+    },
+    {
+        "name":  "Nigerian Navy Microfinance Bank Limited",
+        "code":  "51142",
+        "slug":  "nigerian-navy-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/nigerian-navy-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/nigerian-navy-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "NIRSAL MICROFINANCE",
+        "code":  "51304",
+        "slug":  "nirsal-microfinance",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/nirsal-microfinance.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/nirsal-microfinance.png"
+    },
+    {
+        "name":  "Nombank MFB",
+        "code":  "50072",
+        "slug":  "nombank-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/nombank-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/nombank-mfb.png"
+    },
+    {
+        "name":  "NOVA BANK",
+        "code":  "561",
+        "slug":  "nova-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/nova-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/nova-bank.png"
+    },
+    {
+        "name":  "Novus MFB",
+        "code":  "51371",
+        "slug":  "novus-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/novus-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/novus-mfb.png"
+    },
+    {
+        "name":  "NPF MICROFINANCE BANK",
+        "code":  "50629",
+        "slug":  "npf-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/npf-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/npf-microfinance-bank.png"
+    },
+    {
+        "name":  "NSUK MICROFINANACE BANK",
+        "code":  "51261",
+        "slug":  "nsuk-microfinanace-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/nsuk-microfinanace-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/nsuk-microfinanace-bank.png"
+    },
+    {
+        "name":  "Olabisi Onabanjo University Microfinance Bank",
+        "code":  "50689",
+        "slug":  "olabisi-onabanjo-university-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/olabisi-onabanjo-university-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/olabisi-onabanjo-university-microfinance-bank.png"
+    },
+    {
+        "name":  "OLUCHUKWU MICROFINANCE BANK LTD",
+        "code":  "50697",
+        "slug":  "oluchukwu-microfinance-bank-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/oluchukwu-microfinance-bank-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/oluchukwu-microfinance-bank-ltd.png"
+    },
+    {
+        "name":  "OPay Digital Services Limited (OPay)",
+        "code":  "999992",
+        "slug":  "paycom",
+        "ussd":  "*955#",
+        "logo_file":  "logos_64x64/paycom.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/paycom.png"
+    },
+    {
+        "name":  "Optimus Bank Limited",
+        "code":  "107",
+        "slug":  "optimus-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/optimus-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/optimus-bank-limited.png"
+    },
+    {
+        "name":  "Pact Microfinance Bank",
+        "code":  "51477",
+        "slug":  "pact-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/pact-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/pact-microfinance-bank.png"
+    },
+    {
+        "name":  "Paga",
+        "code":  "100002",
+        "slug":  "paga",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/paga.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/paga.png"
+    },
+    {
+        "name":  "PalmPay",
+        "code":  "999991",
+        "slug":  "palmpay",
+        "ussd":  "*861#",
+        "logo_file":  "logos_64x64/palmpay.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/palmpay.png"
+    },
+    {
+        "name":  "Parallex Bank",
+        "code":  "104",
+        "slug":  "parallex-bank",
+        "ussd":  "*322*318*0#",
+        "logo_file":  "logos_64x64/parallex-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/parallex-bank.png"
+    },
+    {
+        "name":  "Parkway - ReadyCash",
+        "code":  "311",
+        "slug":  "parkway-readycash",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/parkway-readycash.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/parkway-readycash.png"
+    },
+    {
+        "name":  "PATHFINDER MICROFINANCE BANK LIMITED",
+        "code":  "090680",
+        "slug":  "pathfinder-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/pathfinder-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/pathfinder-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "PATRICKGOLD MFB",
+        "code":  "90317",
+        "slug":  "patrickgold-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/patrickgold-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/patrickgold-mfb.png"
+    },
+    {
+        "name":  "Paystack MFB",
+        "code":  "51457",
+        "slug":  "paystack-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/paystack-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/paystack-mfb.png"
+    },
+    {
+        "name":  "Paystack-Titan",
+        "code":  "100039",
+        "slug":  "paystack-titan",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/paystack-titan.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/paystack-titan.png"
+    },
+    {
+        "name":  "Peace Microfinance Bank",
+        "code":  "50743",
+        "slug":  "peace-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/peace-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/peace-microfinance-bank.png"
+    },
+    {
+        "name":  "PECANTRUST MICROFINANCE BANK LIMITED",
+        "code":  "51226",
+        "slug":  "pecantrust-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/pecantrust-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/pecantrust-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Personal Trust MFB",
+        "code":  "51146",
+        "slug":  "personal-trust-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/personal-trust-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/personal-trust-mfb.png"
+    },
+    {
+        "name":  "Petra Mircofinance Bank Plc",
+        "code":  "50746",
+        "slug":  "petra-mircofinance-bank-plc",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/petra-mircofinance-bank-plc.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/petra-mircofinance-bank-plc.png"
+    },
+    {
+        "name":  "Pettysave MFB",
+        "code":  "MFB51452",
+        "slug":  "pettysave-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/pettysave-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/pettysave-mfb.png"
+    },
+    {
+        "name":  "PFI FINANCE COMPANY LIMITED",
+        "code":  "050021",
+        "slug":  "pfi-finance-company-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/pfi-finance-company-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/pfi-finance-company-limited.png"
+    },
+    {
+        "name":  "Platinum Mortgage Bank",
+        "code":  "268",
+        "slug":  "platinum-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/platinum-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/platinum-mortgage-bank.png"
+    },
+    {
+        "name":  "Pocket App",
+        "code":  "00716",
+        "slug":  "pocket-app",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/pocket-app.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/pocket-app.png"
+    },
+    {
+        "name":  "Polaris Bank",
+        "code":  "076",
+        "slug":  "polaris-bank",
+        "ussd":  "*833#",
+        "logo_file":  "logos_64x64/polaris-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/polaris-bank.png"
+    },
+    {
+        "name":  "Polyunwana MFB",
+        "code":  "50864",
+        "slug":  "polyunwana-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/polyunwana-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/polyunwana-mfb.png"
+    },
+    {
+        "name":  "PremiumTrust Bank",
+        "code":  "105",
+        "slug":  "premiumtrust-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/premiumtrust-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/premiumtrust-bank.png"
+    },
+    {
+        "name":  "Prospa Capital Microfinance Bank",
+        "code":  "100052",
+        "slug":  "prospa-capital-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/prospa-capital-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/prospa-capital-microfinance-bank.png"
+    },
+    {
+        "name":  "PROSPERIS FINANCE LIMITED",
+        "code":  "050023",
+        "slug":  "prosperis-finance-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/prosperis-finance-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/prosperis-finance-limited.png"
+    },
+    {
+        "name":  "Providus Bank",
+        "code":  "101",
+        "slug":  "providus-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/providus-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/providus-bank.png"
+    },
+    {
+        "name":  "QuickFund MFB",
+        "code":  "51293",
+        "slug":  "quickfund-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/quickfund-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/quickfund-mfb.png"
+    },
+    {
+        "name":  "Rand Merchant Bank",
+        "code":  "502",
+        "slug":  "rand-merchant-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rand-merchant-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rand-merchant-bank.png"
+    },
+    {
+        "name":  "Rank MFB",
+        "code":  "50130",
+        "slug":  "rank-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rank-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rank-mfb.png"
+    },
+    {
+        "name":  "Refuge Mortgage Bank",
+        "code":  "90067",
+        "slug":  "refuge-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/refuge-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/refuge-mortgage-bank.png"
+    },
+    {
+        "name":  "REHOBOTH MICROFINANCE BANK",
+        "code":  "50761",
+        "slug":  "rehoboth-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rehoboth-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rehoboth-microfinance-bank.png"
+    },
+    {
+        "name":  "Rephidim Microfinance Bank",
+        "code":  "50994",
+        "slug":  "rephidim-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rephidim-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rephidim-microfinance-bank.png"
+    },
+    {
+        "name":  "Retrust Mfb",
+        "code":  "51375",
+        "slug":  "retrust-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/retrust-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/retrust-mfb.png"
+    },
+    {
+        "name":  "Rex Microfinance Bank",
+        "code":  "51108",
+        "slug":  "rex-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rex-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rex-microfinance-bank.png"
+    },
+    {
+        "name":  "Rigo Microfinance Bank Limited",
+        "code":  "51286",
+        "slug":  "rigo-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rigo-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rigo-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "ROCKSHIELD MICROFINANCE BANK",
+        "code":  "50767",
+        "slug":  "rockshield-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rockshield-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rockshield-microfinance-bank.png"
+    },
+    {
+        "name":  "RSU MICROFINANCE BANK",
+        "code":  "50622",
+        "slug":  "rsu-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/rsu-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rsu-microfinance-bank.png"
+    },
+    {
+        "name":  "Rubies MFB",
+        "code":  "125",
+        "slug":  "rubies-mfb",
+        "ussd":  "*7797#",
+        "logo_file":  "logos_64x64/rubies-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/rubies-mfb.png"
+    },
+    {
+        "name":  "Safe Haven MFB",
+        "code":  "51113",
+        "slug":  "safe-haven-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/safe-haven-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/safe-haven-mfb.png"
+    },
+    {
+        "name":  "SAGE GREY FINANCE LIMITED",
+        "code":  "40165",
+        "slug":  "sage-grey-finance-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/sage-grey-finance-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/sage-grey-finance-limited.png"
+    },
+    {
+        "name":  "Shield MFB",
+        "code":  "50582",
+        "slug":  "shield-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/shield-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/shield-mfb.png"
+    },
+    {
+        "name":  "Signature Bank Ltd",
+        "code":  "106",
+        "slug":  "signature-bank-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/signature-bank-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/signature-bank-ltd.png"
+    },
+    {
+        "name":  "Solid Allianze MFB",
+        "code":  "51062",
+        "slug":  "solid-allianze-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/solid-allianze-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/solid-allianze-mfb.png"
+    },
+    {
+        "name":  "Solid Rock MFB",
+        "code":  "50800",
+        "slug":  "solid-rock-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/solid-rock-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/solid-rock-mfb.png"
+    },
+    {
+        "name":  "SOURCE MFB",
+        "code":  "90641",
+        "slug":  "source-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/source-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/source-mfb.png"
+    },
+    {
+        "name":  "Sparkle Microfinance Bank",
+        "code":  "51310",
+        "slug":  "sparkle-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/sparkle-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/sparkle-microfinance-bank.png"
+    },
+    {
+        "name":  "SPECTRUM MFB LTD",
+        "code":  "50756",
+        "slug":  "spectrum-mfb-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/spectrum-mfb-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/spectrum-mfb-ltd.png"
+    },
+    {
+        "name":  "Springfield Microfinance Bank",
+        "code":  "51429",
+        "slug":  "springfield-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/springfield-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/springfield-microfinance-bank.png"
+    },
+    {
+        "name":  "Stanbic IBTC Bank",
+        "code":  "221",
+        "slug":  "stanbic-ibtc-bank",
+        "ussd":  "*909#",
+        "logo_file":  "logos_64x64/stanbic-ibtc-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/stanbic-ibtc-bank.png"
+    },
+    {
+        "name":  "Standard Chartered Bank",
+        "code":  "068",
+        "slug":  "standard-chartered-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/standard-chartered-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/standard-chartered-bank.png"
+    },
+    {
+        "name":  "STANFORD MICROFINANCE BANK",
+        "code":  "090162",
+        "slug":  "stanford-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/stanford-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/stanford-microfinance-bank.png"
+    },
+    {
+        "name":  "STATESIDE MICROFINANCE BANK",
+        "code":  "50809",
+        "slug":  "stateside-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/stateside-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/stateside-microfinance-bank.png"
+    },
+    {
+        "name":  "STB Mortgage Bank",
+        "code":  "070022",
+        "slug":  "stb-mortgage-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/stb-mortgage-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/stb-mortgage-bank.png"
+    },
+    {
+        "name":  "Stellas MFB",
+        "code":  "51253",
+        "slug":  "stellas-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/stellas-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/stellas-mfb.png"
+    },
+    {
+        "name":  "Sterling Bank",
+        "code":  "232",
+        "slug":  "sterling-bank",
+        "ussd":  "*822#",
+        "logo_file":  "logos_64x64/sterling-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/sterling-bank.png"
+    },
+    {
+        "name":  "Summit Bank",
+        "code":  "00305",
+        "slug":  "summit-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/summit-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/summit-bank.png"
+    },
+    {
+        "name":  "Suntrust Bank",
+        "code":  "100",
+        "slug":  "suntrust-bank",
+        "ussd":  "*5230#",
+        "logo_file":  "logos_64x64/suntrust-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/suntrust-bank.png"
+    },
+    {
+        "name":  "Supreme MFB",
+        "code":  "50968",
+        "slug":  "supreme-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/supreme-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/supreme-mfb.png"
+    },
+    {
+        "name":  "Sycamore Microfinance Bank",
+        "code":  "51056",
+        "slug":  "sycamore-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/sycamore-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/sycamore-microfinance-bank.png"
+    },
+    {
+        "name":  "TAJ Bank",
+        "code":  "302",
+        "slug":  "taj-bank",
+        "ussd":  "*898#",
+        "logo_file":  "logos_64x64/taj-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/taj-bank.png"
+    },
+    {
+        "name":  "Tangerine Money",
+        "code":  "51269",
+        "slug":  "tangerine-money",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/tangerine-money.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/tangerine-money.png"
+    },
+    {
+        "name":  "Tatum Bank",
+        "code":  "109",
+        "slug":  "tatum-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/tatum-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/tatum-bank.png"
+    },
+    {
+        "name":  "TENN",
+        "code":  "51403",
+        "slug":  "tenn",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/tenn.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/tenn.png"
+    },
+    {
+        "name":  "Think Finance Microfinance Bank",
+        "code":  "677",
+        "slug":  "think-finance-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/think-finance-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/think-finance-microfinance-bank.png"
+    },
+    {
+        "name":  "Titan Bank",
+        "code":  "102",
+        "slug":  "titan-trust-bank",
+        "ussd":  "*922#",
+        "logo_file":  "logos_64x64/titan-trust-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/titan-trust-bank.png"
+    },
+    {
+        "name":  "TOPRATE MFB",
+        "code":  "90801",
+        "slug":  "toprate-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/toprate-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/toprate-mfb.png"
+    },
+    {
+        "name":  "TransPay MFB",
+        "code":  "090708",
+        "slug":  "transpay-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/transpay-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/transpay-mfb.png"
+    },
+    {
+        "name":  "U and C MFB",
+        "code":  "50840",
+        "slug":  "u-and-c-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/u-and-c-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/u-and-c-mfb.png"
+    },
+    {
+        "name":  "UBJ Microfinance Bank Limited",
+        "code":  "51396",
+        "slug":  "ubj-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ubj-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ubj-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "Uhuru MFB",
+        "code":  "51322",
+        "slug":  "uhuru-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/uhuru-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/uhuru-mfb.png"
+    },
+    {
+        "name":  "Ultraviolet Microfinance Bank",
+        "code":  "51080",
+        "slug":  "ultraviolet-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/ultraviolet-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/ultraviolet-microfinance-bank.png"
+    },
+    {
+        "name":  "Umunnachi Microfinance Bank Ltd",
+        "code":  "51097",
+        "slug":  "umunnachi-microfinance-bank-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/umunnachi-microfinance-bank-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/umunnachi-microfinance-bank-ltd.png"
+    },
+    {
+        "name":  "Unaab Microfinance Bank Limited",
+        "code":  "50870",
+        "slug":  "unaab-microfinance-bank-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/unaab-microfinance-bank-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/unaab-microfinance-bank-limited.png"
+    },
+    {
+        "name":  "UNIABUJA MFB",
+        "code":  "51447",
+        "slug":  "uniabuja-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/uniabuja-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/uniabuja-mfb.png"
+    },
+    {
+        "name":  "Unical MFB",
+        "code":  "50871",
+        "slug":  "unical-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/unical-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/unical-mfb.png"
+    },
+    {
+        "name":  "Unilag Microfinance Bank",
+        "code":  "51316",
+        "slug":  "unilag-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/unilag-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/unilag-microfinance-bank.png"
+    },
+    {
+        "name":  "UNIMAID MICROFINANCE BANK",
+        "code":  "50875",
+        "slug":  "unimaid-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/unimaid-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/unimaid-microfinance-bank.png"
+    },
+    {
+        "name":  "Union Bank of Nigeria",
+        "code":  "032",
+        "slug":  "union-bank-of-nigeria",
+        "ussd":  "*826#",
+        "logo_file":  "logos_64x64/union-bank-of-nigeria.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/union-bank-of-nigeria.png"
+    },
+    {
+        "name":  "United Bank For Africa",
+        "code":  "033",
+        "slug":  "united-bank-for-africa",
+        "ussd":  "*919#",
+        "logo_file":  "logos_64x64/united-bank-for-africa.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/united-bank-for-africa.png"
+    },
+    {
+        "name":  "Unity Bank",
+        "code":  "215",
+        "slug":  "unity-bank",
+        "ussd":  "*7799#",
+        "logo_file":  "logos_64x64/unity-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/unity-bank.png"
+    },
+    {
+        "name":  "UNIUYO Microfinance Bank Ltd",
+        "code":  "50880",
+        "slug":  "uniuyo-microfinance-bank-ltd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/uniuyo-microfinance-bank-ltd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/uniuyo-microfinance-bank-ltd.png"
+    },
+    {
+        "name":  "Uzondu Microfinance Bank Awka Anambra State",
+        "code":  "50894",
+        "slug":  "uzondu-microfinance-bank-awka-anambra-state",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/uzondu-microfinance-bank-awka-anambra-state.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/uzondu-microfinance-bank-awka-anambra-state.png"
+    },
+    {
+        "name":  "Vale Finance Limited",
+        "code":  "050020",
+        "slug":  "vale-finance-limited",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/vale-finance-limited.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/vale-finance-limited.png"
+    },
+    {
+        "name":  "VFD Microfinance Bank Limited",
+        "code":  "566",
+        "slug":  "vfd",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/vfd.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/vfd.png"
+    },
+    {
+        "name":  "Victory MFB",
+        "code":  "51085",
+        "slug":  "victory-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/victory-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/victory-mfb.png"
+    },
+    {
+        "name":  "VISTA MFB",
+        "code":  "90787",
+        "slug":  "vista-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/vista-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/vista-mfb.png"
+    },
+    {
+        "name":  "Waya Microfinance Bank",
+        "code":  "51355",
+        "slug":  "waya-microfinance-bank",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/waya-microfinance-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/waya-microfinance-bank.png"
+    },
+    {
+        "name":  "Wema Bank",
+        "code":  "035",
+        "slug":  "wema-bank",
+        "ussd":  "*945#",
+        "logo_file":  "logos_64x64/wema-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/wema-bank.png"
+    },
+    {
+        "name":  "Weston Charis MFB",
+        "code":  "51386",
+        "slug":  "weston-charis-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/weston-charis-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/weston-charis-mfb.png"
+    },
+    {
+        "name":  "Whitecrust Finance Company",
+        "code":  "402001",
+        "slug":  "whitecrust-finance-company",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/whitecrust-finance-company.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/whitecrust-finance-company.png"
+    },
+    {
+        "name":  "Xpress Wallet",
+        "code":  "100040",
+        "slug":  "xpress-wallet",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/xpress-wallet.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/xpress-wallet.png"
+    },
+    {
+        "name":  "Yes MFB",
+        "code":  "594",
+        "slug":  "yes-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/yes-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/yes-mfb.png"
+    },
+    {
+        "name":  "Zap",
+        "code":  "00zap",
+        "slug":  "zap",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/zap.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/zap.png"
+    },
+    {
+        "name":  "Zenith Bank",
+        "code":  "057",
+        "slug":  "zenith-bank",
+        "ussd":  "*966#",
+        "logo_file":  "logos_64x64/zenith-bank.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/zenith-bank.png"
+    },
+    {
+        "name":  "Zitra MFB",
+        "code":  "51373",
+        "slug":  "zitra-mfb",
+        "ussd":  "",
+        "logo_file":  "logos_64x64/zitra-mfb.png",
+        "logo_url":  "https://nigerianbanks.xyz/logo/zitra-mfb.png"
+    }
+]
