@@ -1,14 +1,73 @@
 const fs = require("node:fs");
 const http = require("node:http");
 const path = require("node:path");
+const {
+  findBankByCode,
+  findBankBySlugOrCode,
+  getSafeLogoUrl,
+  isValidIdentifier,
+} = require("./api/_lookup");
 
 const ROOT = __dirname;
 const PORT = 8000;
 const MIME_TYPES = {
+  ".csv": "text/csv; charset=utf-8",
   ".html": "text/html; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
   ".png": "image/png",
   ".svg": "image/svg+xml",
 };
+
+function sendJson(response, statusCode, value, method = "GET") {
+  const body = JSON.stringify(value);
+  response.writeHead(statusCode, {
+    "Content-Type": MIME_TYPES[".json"],
+    "Content-Length": Buffer.byteLength(body),
+    "Cache-Control": "public, max-age=300",
+  });
+  response.end(method === "HEAD" ? undefined : body);
+}
+
+function loadBanks(response, callback) {
+  fs.readFile(path.join(ROOT, "banks.json"), "utf8", (error, data) => {
+    if (error) {
+      sendJson(response, 500, { error: "Unable to load bank data" });
+      return;
+    }
+
+    try {
+      callback(JSON.parse(data.replace(/^\uFEFF/, "")));
+    } catch (parseError) {
+      console.error(`Could not read bank data: ${parseError.message}`);
+      sendJson(response, 500, { error: "Unable to read bank data" });
+    }
+  });
+}
+
+function sendLogoRedirect(response, identifier, finder, invalidMessage, notFoundMessage) {
+  if (!isValidIdentifier(identifier)) {
+    response.writeHead(400, { "X-Content-Type-Options": "nosniff" });
+    response.end(invalidMessage);
+    return;
+  }
+
+  loadBanks(response, (banks) => {
+    const bank = finder(banks, identifier);
+    const logoUrl = getSafeLogoUrl(bank);
+    if (!logoUrl) {
+      response.writeHead(404, { "X-Content-Type-Options": "nosniff" });
+      response.end(notFoundMessage);
+      return;
+    }
+
+    response.writeHead(302, {
+      Location: logoUrl,
+      "Cache-Control": "public, max-age=86400",
+      "X-Content-Type-Options": "nosniff",
+    });
+    response.end();
+  });
+}
 
 const server = http.createServer((request, response) => {
   if (request.method !== "GET" && request.method !== "HEAD") {
@@ -26,15 +85,43 @@ const server = http.createServer((request, response) => {
     return;
   }
 
+  if (pathname === "/api/banks") {
+    loadBanks(response, (banks) => {
+      sendJson(response, 200, banks, request.method);
+    });
+    return;
+  }
+
+  const logoMatch = pathname.match(/^\/api\/logo\/([^/]+)$/);
+  if (logoMatch) {
+    sendLogoRedirect(
+      response,
+      logoMatch[1].trim(),
+      findBankBySlugOrCode,
+      "Invalid logo identifier",
+      "Logo not found"
+    );
+    return;
+  }
+
+  const bankCodeMatch = pathname.match(/^\/api\/banks\/([^/]+)$/);
+  if (bankCodeMatch) {
+    sendLogoRedirect(
+      response,
+      bankCodeMatch[1].trim(),
+      findBankByCode,
+      "Invalid bank code",
+      "Bank code not found"
+    );
+    return;
+  }
+
   const relativePath =
     pathname === "/"
-      ? "bank_codes.html"
-      : pathname.startsWith("/logos_64x64/") &&
-          /^[a-z0-9-]+\.png$/i.test(pathname.slice("/logos_64x64/".length))
+      ? "index.html"
+      : ["index.html", "banks.csv"].includes(pathname.slice(1))
         ? pathname.slice(1)
-        : ["bank_codes.html", "bank_logos_atlas.svg", "favicon.svg"].includes(pathname.slice(1))
-          ? pathname.slice(1)
-          : null;
+        : null;
 
   if (!relativePath) {
     response.writeHead(404);
@@ -71,3 +158,5 @@ server.on("error", (error) => {
 server.listen(PORT, "127.0.0.1", () => {
   console.log(`Bank directory website running at http://127.0.0.1:${PORT}/`);
 });
+
+module.exports = server;

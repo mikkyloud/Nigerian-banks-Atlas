@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <title>Nigerian Bank Codes & Logos</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #17283e;
+      background: #f3f6fa;
+      font-synthesis: none;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header {
+      padding: clamp(2rem, 7vw, 5rem) max(1.25rem, calc((100% - 1120px) / 2));
+      color: #fff;
+      background: radial-gradient(ellipse at 82% 4%, #315c84 0, transparent 38%), #10233f;
+    }
+    .eyebrow {
+      margin: 0 0 .65rem;
+      color: #f7bd78;
+      font-size: .78rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    h1 { max-width: 760px; margin: 0; font-size: clamp(2rem, 6vw, 3.8rem); line-height: 1.05; letter-spacing: -.045em; }
+    .intro { max-width: 620px; margin: 1rem 0 0; color: #cfdae8; line-height: 1.65; }
+    main { max-width: 1120px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: .25rem 0 1rem;
+    }
+    .search { flex: 1 1 320px; }
+    label { display: block; margin-bottom: .45rem; color: #344a63; font-size: .9rem; font-weight: 650; }
+    input {
+      width: 100%;
+      min-height: 48px;
+      padding: .7rem .85rem;
+      border: 1px solid #c9d3df;
+      border-radius: .65rem;
+      background: #fff;
+      color: #17283e;
+      font: inherit;
+      outline: none;
+    }
+    input:focus { border-color: #376a9b; box-shadow: 0 0 0 3px #376a9b25; }
+    #result-count { margin: 1.5rem 0 0; color: #53677e; font-size: .92rem; }
+    .table-wrap { overflow-x: auto; border: 1px solid #e0e6ed; border-radius: .85rem; background: #fff; box-shadow: 0 10px 30px #10233f0b; }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; }
+    th, td { padding: .8rem 1rem; border-bottom: 1px solid #edf0f4; text-align: left; }
+    th { background: #f8fafc; color: #52657c; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: #f9fbfd; }
+    .bank-logo { display: block; width: 64px; height: 64px; border: 1px solid #e8edf2; border-radius: .55rem; object-fit: contain; background: #fff; }
+    .bank-name { color: #17283e; font-weight: 650; }
+    a { color: #245c8d; font-weight: 650; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #a45b20; }
+    .logo-link { white-space: nowrap; }
+    #message { padding: 1rem; color: #52657c; }
+    #message[hidden] { display: none; }
+    footer { margin-top: 1rem; color: #65768a; font-size: .84rem; }
+
+    @media (max-width: 600px) {
+      header { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+      th, td { padding: .7rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Nigerian bank directory</p>
+    <h1>Bank codes and logos, all in one place.</h1>
+    <p class="intro">Search by bank name or code. Select a code to open its matching Cloudinary logo, or open the original image.</p>
+  </header>
+  <main>
+    <div class="toolbar">
+      <div class="search">
+        <label for="search">Search bank name or code</label>
+        <input id="search" type="search" autocomplete="off" placeholder="For example, Access Bank or 044">
+      </div>
+      <p id="result-count" aria-live="polite">Loading banks…</p>
+    </div>
+    <p id="message" role="status" hidden></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Logo</th><th scope="col">Bank</th><th scope="col">Code</th><th scope="col">Original image</th></tr>
+        </thead>
+        <tbody id="banks"></tbody>
+      </table>
+    </div>
+    <footer>Logos are served from Cloudinary. Each bank code opens its matching image.</footer>
+  </main>
+  <script>
+    const search = document.getElementById("search");
+    const bankTable = document.getElementById("banks");
+    const resultCount = document.getElementById("result-count");
+    const message = document.getElementById("message");
+    let banks = [];
+
+    function addCell(row, content) {
+      const cell = document.createElement("td");
+      if (content instanceof Node) cell.append(content);
+      else cell.textContent = content;
+      row.append(cell);
+    }
+
+    function getBankName(bank) {
+      return String(bank && (bank.name ?? bank.bank_name ?? bank.slug) || "");
+    }
+
+    function getBankCode(bank) {
+      return String(bank && bank.code !== undefined && bank.code !== null ? bank.code : "");
+    }
+
+    function getSafeImageUrl(url) {
+      if (typeof url !== "string" || !url) return "";
+      try {
+        const parsed = new URL(url);
+        return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : "";
+      } catch {
+        return "";
+      }
+    }
+
+    function renderBanks() {
+      const query = String(search.value || "").trim().toLocaleLowerCase();
+      const validBanks = banks.filter((bank) => bank && typeof bank === "object");
+      const exactCodeMatches = query
+        ? validBanks.filter((bank) =>
+            getBankCode(bank).trim().toLocaleLowerCase() === query
+          )
+        : [];
+      const matches = exactCodeMatches.length
+        ? exactCodeMatches
+        : validBanks.filter((bank) =>
+            getBankName(bank).toLocaleLowerCase().includes(query) ||
+            getBankCode(bank).toLocaleLowerCase().includes(query)
+          );
+      bankTable.replaceChildren();
+      resultCount.textContent = `${matches.length} of ${validBanks.length} banks`;
+      message.hidden = matches.length > 0;
+      message.textContent = matches.length ? "" : "No banks match that search.";
+
+      for (const bank of matches) {
+        const bankName = getBankName(bank) || "Unknown bank";
+        const bankCode = getBankCode(bank);
+        const fullImageUrl = getSafeImageUrl(bank.cloudinary_url || bank.logo_url);
+        const thumbImageUrl = getSafeImageUrl(bank.logo_url || bank.cloudinary_url);
+
+        const row = document.createElement("tr");
+        const logoLink = document.createElement("a");
+        if (fullImageUrl) {
+          logoLink.href = fullImageUrl;
+          logoLink.target = "_blank";
+          logoLink.rel = "noopener noreferrer";
+        }
+        logoLink.setAttribute("aria-label", `Open ${bankName} logo in Cloudinary`);
+
+        const image = document.createElement("img");
+        image.className = "bank-logo";
+        if (thumbImageUrl) {
+          image.src = thumbImageUrl;
+        }
+        image.alt = `${bankName} logo`;
+        image.loading = "lazy";
+        image.addEventListener("error", () => {
+          image.alt = `${bankName} logo unavailable; open the image in Cloudinary`;
+          image.removeAttribute("src");
+        }, { once: true });
+        logoLink.append(image);
+
+        const codeLink = document.createElement("a");
+        if (fullImageUrl) {
+          codeLink.href = fullImageUrl;
+          codeLink.target = "_blank";
+          codeLink.rel = "noopener noreferrer";
+        }
+        codeLink.setAttribute("aria-label", `Open ${bankName} logo`);
+        codeLink.textContent = bankCode;
+
+        const originalLink = document.createElement("a");
+        originalLink.className = "logo-link";
+        if (fullImageUrl) {
+          originalLink.href = fullImageUrl;
+          originalLink.target = "_blank";
+          originalLink.rel = "noopener noreferrer";
+        }
+        originalLink.textContent = "Open original";
+
+        addCell(row, logoLink);
+        const name = document.createElement("span");
+        name.className = "bank-name";
+        name.textContent = bankName;
+        addCell(row, name);
+        const codeCell = document.createElement("td");
+        codeCell.append(codeLink);
+        row.append(codeCell);
+        addCell(row, originalLink);
+        bankTable.append(row);
+      }
+    }
+
+    search.addEventListener("input", renderBanks);
+
+    fetch("/api/banks", { headers: { Accept: "application/json" } })
+      .then((response) => {
+        if (!response.ok) throw new Error(`Bank API returned ${response.status}`);
+        return response.json();
+      })
+      .then((records) => {
+        if (!Array.isArray(records)) throw new Error("Bank API returned an invalid response");
+        banks = records;
+        renderBanks();
+      })
+      .catch((error) => {
+        resultCount.textContent = "Unable to load banks";
+        message.textContent = `Could not connect to the bank API (${error.message}). Run the app with node serve.js or open its deployed website; opening index.html directly will not load bank links.`;
+        message.hidden = false;
+      });
+  </script>
+</body>
+</html>

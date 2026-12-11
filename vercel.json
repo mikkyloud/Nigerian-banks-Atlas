@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/bank_codes.html"
+      "destination": "/index.html"
     }
   ]
 }
