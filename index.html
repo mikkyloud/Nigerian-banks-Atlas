@@ -112,13 +112,15 @@
     .bank-link {
       display: flex;
       align-items: center;
+      justify-content: space-between;
       gap: 0.85rem;
       padding: 0.65rem 0;
       color: inherit;
       text-decoration: none;
     }
 
-    .bank-link:hover .bank-name {
+    .bank-link:hover .bank-code {
+      color: #111827;
       text-decoration: underline;
     }
 
@@ -130,7 +132,7 @@
       display: block;
     }
 
-    .bank-initials {
+    .bank-fallback {
       width: 40px;
       height: 40px;
       flex-shrink: 0;
@@ -140,24 +142,15 @@
       border-radius: 4px;
       background: #f3f4f6;
       color: #4b5563;
-      font-size: 0.75rem;
+      font-size: 0.7rem;
       font-weight: 600;
-      letter-spacing: 0.02em;
       user-select: none;
     }
 
-    .bank-name {
-      flex: 1;
-      min-width: 0;
-      color: #111827;
-      font-size: 0.95rem;
-      font-weight: 500;
-    }
-
     .bank-code {
-      color: #6b7280;
+      color: #374151;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       font-variant-numeric: tabular-nums;
       flex-shrink: 0;
     }
@@ -170,11 +163,11 @@
       id="search"
       type="search"
       autocomplete="off"
-      aria-label="Search by bank name or code"
-      placeholder="Search by bank name or code"
+      aria-label="Search by bank code"
+      placeholder="Search by bank code"
     >
     <p id="status" role="status" aria-live="polite"></p>
-    <ul id="results" aria-label="Matching banks"></ul>
+    <ul id="results" aria-label="Matching bank codes"></ul>
   </main>
   <script>
     const searchInput = document.getElementById("search");
@@ -186,10 +179,6 @@
     let hasLoadError = false;
     let redirectTimer = null;
     let currentMatches = [];
-
-    function getBankName(bank) {
-      return String((bank && (bank.name ?? bank.bank_name ?? bank.slug)) || "");
-    }
 
     function getBankCode(bank) {
       return bank && bank.code !== undefined && bank.code !== null ? String(bank.code) : "";
@@ -209,21 +198,11 @@
       return getSafeImageUrl(bank && (bank.cloudinary_url || bank.logo_url));
     }
 
-    function getInitials(name) {
-      const words = String(name || "")
-        .trim()
-        .split(/[^a-zA-Z0-9]+/)
-        .filter(Boolean);
-      if (words.length === 0) return "?";
-      if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
-      return (words[0][0] + words[1][0]).toUpperCase();
-    }
-
-    function createLogoFallback(bankName) {
+    function createLogoFallback(bankCode) {
       const placeholder = document.createElement("span");
-      placeholder.className = "bank-initials";
+      placeholder.className = "bank-fallback";
       placeholder.setAttribute("aria-hidden", "true");
-      placeholder.textContent = getInitials(bankName);
+      placeholder.textContent = bankCode ? bankCode.slice(0, 3) : "?";
       return placeholder;
     }
 
@@ -240,7 +219,7 @@
       clearPendingRedirect();
       searchInput.value = "";
       resultsList.replaceChildren();
-      statusLine.textContent = `Opening ${getBankName(bank) || "bank"} logo...`;
+      statusLine.textContent = "Opening logo...";
       window.location.assign(targetUrl);
       return true;
     }
@@ -269,30 +248,23 @@
     function findMatches(query) {
       const exactCodeMatches = [];
       const prefixCodeMatches = [];
-      const nameMatches = [];
-      const seen = new Set();
 
       for (const bank of banks) {
         if (!bank || typeof bank !== "object") continue;
         const code = getBankCode(bank).trim().toLowerCase();
-        const name = getBankName(bank).toLowerCase();
+        if (!code) continue;
 
         if (code === query) {
           exactCodeMatches.push(bank);
-          seen.add(bank);
         } else if (code.startsWith(query)) {
           prefixCodeMatches.push(bank);
-          seen.add(bank);
-        } else if (name.includes(query)) {
-          nameMatches.push(bank);
-          seen.add(bank);
         }
       }
 
       return {
         exactCodeMatches,
         prefixCodeMatches,
-        combined: [...exactCodeMatches, ...prefixCodeMatches, ...nameMatches],
+        combined: [...exactCodeMatches, ...prefixCodeMatches],
       };
     }
 
@@ -346,7 +318,6 @@
           : `${combined.length} ${combined.length === 1 ? "match" : "matches"}`;
 
       for (const bank of visibleMatches) {
-        const bankName = getBankName(bank) || "Unknown bank";
         const bankCode = getBankCode(bank);
         const thumbUrl = getSafeImageUrl(bank.logo_url || bank.cloudinary_url);
         const targetUrl = getTargetLogoUrl(bank);
@@ -366,29 +337,25 @@
           img.width = 40;
           img.height = 40;
           img.src = thumbUrl;
-          img.alt = `${bankName} logo`;
+          img.alt = bankCode ? `Logo for code ${bankCode}` : "Bank logo";
           img.loading = "lazy";
           img.addEventListener(
             "error",
             () => {
-              img.replaceWith(createLogoFallback(bankName));
+              img.replaceWith(createLogoFallback(bankCode));
             },
             { once: true }
           );
           container.append(img);
         } else {
-          container.append(createLogoFallback(bankName));
+          container.append(createLogoFallback(bankCode));
         }
-
-        const nameEl = document.createElement("span");
-        nameEl.className = "bank-name";
-        nameEl.textContent = bankName;
 
         const codeEl = document.createElement("span");
         codeEl.className = "bank-code";
         codeEl.textContent = bankCode;
 
-        container.append(nameEl, codeEl);
+        container.append(codeEl);
         row.append(container);
         resultsList.append(row);
       }
